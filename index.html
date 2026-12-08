@@ -69,6 +69,12 @@
   .stat b{display:block;font-size:22px;font-weight:900;color:var(--accent);line-height:1.3}
   .stat span{font-size:12px;color:var(--muted)}
 
+  .video{margin-top:32px}
+  .video h4{margin:0 0 10px;font-size:16px;font-weight:700}
+  .video-frame{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+  .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .video p{margin:8px 0 0;font-size:13px;color:var(--muted)}
+
   /* cards */
   .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
   .card{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
@@ -206,6 +212,13 @@
             <a class="btn ghost" href="PDF檔_壓縮版/marketplace.pdf" target="_blank" rel="noopener">作品重點整理（4 頁）</a>
           </div>
         </div>
+      </div>
+      <div class="video">
+        <h4>平台介紹影片</h4>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/9if4Ehs4zkg" title="校園二手交易平台介紹影片" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p>影片無法播放？<a href="https://youtu.be/9if4Ehs4zkg" target="_blank" rel="noopener">到 YouTube 觀看 ↗</a></p>
       </div>
     </div>
   </section>
